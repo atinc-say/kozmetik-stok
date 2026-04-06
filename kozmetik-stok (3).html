@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kozmetik Stok">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>💄 Kozmetik Stok</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body { background:#fdf4f9; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; overscroll-behavior:none; }
+::-webkit-scrollbar { display:none; }
+
+.header { background:linear-gradient(135deg,#e879a0 0%,#a855f7 100%); padding:52px 16px 20px; color:white; }
+.header h1 { font-size:22px; font-weight:800; }
+.header p  { font-size:12px; opacity:.72; margin-top:3px; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px; }
+.stat { background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.12); border-radius:13px; padding:9px 4px; text-align:center; }
+.stat.alert { background:rgba(255,255,255,.28); border-color:rgba(255,255,255,.5); }
+.stat-val { font-size:24px; font-weight:800; line-height:1; }
+.stat-lbl { font-size:9.5px; opacity:.85; margin-top:3px; }
+
+.excel-bar { padding:10px 12px 0; }
+.btn-excel {
+  width:100%; display:flex; align-items:center; justify-content:center; gap:7px;
+  padding:11px; border-radius:13px; border:none; cursor:pointer;
+  font-size:13px; font-weight:700; font-family:inherit;
+  background:white; color:#16a34a;
+  box-shadow:0 2px 10px rgba(22,163,74,.18);
+}
+
+.search-wrap { padding:10px 12px 0; }
+.search-wrap input { width:100%; background:white; border:1.5px solid #fce7f3; border-radius:18px; padding:13px 16px; font-size:14px; outline:none; box-shadow:0 5px 16px rgba(232,121,160,.18); font-family:inherit; }
+
+.tabs { display:flex; gap:7px; padding:10px 12px 2px; overflow-x:auto; scrollbar-width:none; }
+.tab { white-space:nowrap; flex-shrink:0; padding:7px 14px; border-radius:22px; font-size:12px; font-weight:600; border:none; cursor:pointer; font-family:inherit; background:white; color:#6b7280; box-shadow:0 1px 4px rgba(0,0,0,.09); position:relative; }
+.tab.active { background:linear-gradient(135deg,#e879a0,#a855f7); color:white; box-shadow:0 3px 10px rgba(232,121,160,.45); }
+.tab.biten-tab.active { background:linear-gradient(135deg,#6b7280,#374151); box-shadow:0 3px 10px rgba(107,114,128,.4); }
+.tab-badge { position:absolute; top:-4px; right:-4px; background:#ef4444; color:white; border-radius:10px; font-size:9px; font-weight:800; padding:1px 5px; min-width:16px; text-align:center; }
+
+.count { padding:5px 16px 6px; font-size:11px; color:#b0b8c8; }
+.list  { padding:0 12px 110px; display:flex; flex-direction:column; gap:9px; }
+
+.card { background:white; border-radius:17px; border-left:4.5px solid #22c55e; box-shadow:0 2px 10px rgba(0,0,0,.06); padding:12px 12px 11px; }
+.card-top { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; }
+.card-name { font-weight:700; font-size:13.5px; color:#111827; line-height:1.35; }
+.card-sub  { font-size:11px; color:#9ca3af; margin-top:2px; }
+.card-btns { display:flex; gap:5px; flex-shrink:0; padding-top:2px; }
+.btn-icon  { border:none; border-radius:9px; padding:5px 9px; cursor:pointer; font-size:14px; line-height:1; font-family:inherit; }
+.btn-edit  { background:#f3f4f6; }
+.btn-del   { background:#fef2f2; }
+.card-bottom { display:flex; align-items:center; justify-content:space-between; margin-top:11px; }
+.badge { display:flex; align-items:center; gap:6px; border-radius:9px; padding:5px 10px; }
+.dot   { width:7px; height:7px; border-radius:50%; flex-shrink:0; }
+.badge-text { font-size:11.5px; font-weight:700; }
+.badge-date { font-size:10px; color:#d1d5db; }
+.qty { display:flex; align-items:center; gap:7px; flex-shrink:0; }
+.qty-btn { width:28px; height:28px; border-radius:50%; border:1.5px solid #e5e7eb; background:white; cursor:pointer; font-size:18px; font-weight:700; display:flex; align-items:center; justify-content:center; color:#6b7280; line-height:1; font-family:inherit; }
+.qty-btn.plus { border:none; background:linear-gradient(135deg,#e879a0,#a855f7); color:white; }
+.qty-val { min-width:22px; text-align:center; font-weight:800; font-size:16px; color:#111827; }
+
+.biten-card { background:white; border-radius:17px; border-left:4.5px solid #9ca3af; box-shadow:0 2px 10px rgba(0,0,0,.05); padding:12px; }
+.biten-card .card-name { color:#374151; }
+.biten-bottom { margin-top:10px; display:flex; flex-direction:column; gap:8px; }
+.stars-line { display:flex; gap:2px; align-items:center; }
+.yorum-chip { background:#f3f4f6; border-radius:8px; padding:5px 10px; font-size:11px; color:#6b7280; font-style:italic; word-break:break-word; line-height:1.4; }
+.bitis-info { font-size:10px; color:#d1d5db; margin-top:2px; }
+.biten-actions { display:flex; gap:6px; }
+.btn-rate    { flex:1; background:#fdf4f9; color:#e879a0; border:1px solid #fce7f3; border-radius:10px; padding:7px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; }
+.btn-restore { flex:1; background:#f0fdf4; color:#16a34a; border:none; border-radius:10px; padding:7px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; }
+.btn-pdel    { flex:1; background:#fef2f2; color:#dc2626; border:none; border-radius:10px; padding:7px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; }
+
+.empty { text-align:center; padding:56px 24px; color:#9ca3af; }
+.empty-ico { font-size:44px; }
+.empty-txt { margin-top:10px; font-size:15px; font-weight:600; }
+
+.fab { position:fixed; bottom:24px; right:24px; width:58px; height:58px; border-radius:50%; background:linear-gradient(135deg,#e879a0,#a855f7); border:none; cursor:pointer; font-size:30px; color:white; box-shadow:0 5px 22px rgba(232,121,160,.55); display:flex; align-items:center; justify-content:center; z-index:40; font-family:inherit; }
+
+.overlay, .rate-overlay { position:fixed; inset:0; background:rgba(0,0,0,.52); z-index:50; display:flex; align-items:flex-end; }
+.rate-overlay { z-index:55; }
+.sheet, .rate-sheet { background:white; width:100%; border-radius:24px 24px 0 0; padding:8px 22px 40px; max-height:88vh; overflow-y:auto; }
+.sheet-handle { width:38px; height:4px; background:#e5e7eb; border-radius:2px; margin:12px auto 18px; }
+.sheet h2, .rate-sheet h2 { font-size:18px; font-weight:800; color:#111827; margin-bottom:18px; }
+.field { margin-bottom:14px; }
+.field label { font-size:12px; color:#6b7280; font-weight:700; display:block; margin-bottom:5px; }
+.field input, .field select, .field textarea { width:100%; border:1.5px solid #e5e7eb; border-radius:12px; padding:10px 14px; font-size:14px; outline:none; background:white; font-family:inherit; }
+.field textarea { resize:none; min-height:80px; line-height:1.5; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color:#e879a0; }
+.modal-btns { display:flex; gap:10px; margin-top:22px; }
+.btn-cancel { flex:1; padding:14px; border-radius:14px; border:1.5px solid #e5e7eb; background:white; font-size:14px; font-weight:700; color:#6b7280; cursor:pointer; font-family:inherit; }
+.btn-save   { flex:1; padding:14px; border-radius:14px; border:none; background:linear-gradient(135deg,#e879a0,#a855f7); font-size:14px; font-weight:700; color:white; cursor:pointer; font-family:inherit; }
+
+.rate-product { font-size:13px; color:#6b7280; margin-bottom:16px; font-weight:600; }
+.stars-big { display:flex; gap:8px; justify-content:center; margin:6px 0 18px; }
+.star-big { font-size:38px; cursor:pointer; transition:transform .12s; user-select:none; }
+.star-big:active { transform:scale(1.25); }
+
+.confirm-overlay { position:fixed; inset:0; background:rgba(0,0,0,.52); z-index:60; display:flex; align-items:center; justify-content:center; padding:24px; }
+.confirm-box { background:white; border-radius:22px; padding:28px 24px; width:100%; max-width:320px; text-align:center; }
+.confirm-ico { font-size:38px; }
+.confirm-box h3 { margin:14px 0 6px; font-size:17px; font-weight:800; color:#111827; }
+.confirm-box p  { color:#9ca3af; font-size:13px; margin-bottom:22px; }
+.btn-del-confirm { flex:1; padding:13px; border-radius:12px; border:none; background:#ef4444; font-size:14px; font-weight:700; color:white; cursor:pointer; font-family:inherit; }
+
+.toast { position:fixed; bottom:100px; left:50%; transform:translateX(-50%); background:#111827; color:white; border-radius:22px; padding:11px 22px; font-size:13px; font-weight:700; z-index:70; white-space:nowrap; box-shadow:0 4px 16px rgba(0,0,0,.32); animation:fadeUp .2s ease; }
+@keyframes fadeUp { from { opacity:0; transform:translateX(-50%) translateY(8px); } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<input type="file" id="import-file" accept=".json" style="display:none">
+
+<script>
+const CATEGORIES = ['Tonikler','Serumlar','Nemlendiriciler','Göz Kremleri','Güneş Kremleri','Su Bazlı Temizleyici','Yağ Bazlı Temizleyici','Makyaj Temizleyici'];
+const EMOJI = {'Tonikler':'💧','Serumlar':'✨','Nemlendiriciler':'🧴','Göz Kremleri':'👁️','Güneş Kremleri':'☀️','Su Bazlı Temizleyici':'🫧','Yağ Bazlı Temizleyici':'🫙','Makyaj Temizleyici':'🧼'};
+const ST = {expired:{c:'#ef4444',bg:'#fef2f2'},critical:{c:'#f97316',bg:'#fff7ed'},warning:{c:'#eab308',bg:'#fefce8'},good:{c:'#22c55e',bg:'#f0fdf4'},unknown:{c:'#9ca3af',bg:'#f9fafb'}};
+const RATING_LABELS = ['','😞 Berbat','😐 İdare eder','🙂 İyi','😊 Çok iyi','🤩 Mükemmel'];
+
+const INITIAL = [
+  {id:'t1',category:'Tonikler',name:'BIBIMCOS Rice Extract Toner',ml:'150 ml',expiry:'2027-05-21',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'t2',category:'Tonikler',name:'Newlab rose hydrosol glycolic asit',ml:'30 ml',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'t3',category:'Tonikler',name:'Eqqualberry swimming pool toner',ml:'300 ml',expiry:'2028-03-05',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'t4',category:'Tonikler',name:'Lunova Milk Theraphy',ml:'150 ml',expiry:'2028-07-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'t5',category:'Tonikler',name:'Newlab Multipeptit Toner',ml:'150 ml',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'t6',category:'Tonikler',name:'BIBIMCOS Houttuynia Extract',ml:'200 ml',expiry:'2027-06-12',adet:5,bitti:false,rating:0,yorum:''},
+  {id:'t7',category:'Tonikler',name:'Melatonin liposome tonik',ml:'200 ml',expiry:'2028-11-20',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g1',category:'Göz Kremleri',name:"GOODAL Vita-C Eye Gel PATCH",ml:"60'lı",expiry:'2026-08-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g2',category:'Göz Kremleri',name:"BIBIMCOS Retino Peptide Eye Patch",ml:"60'lı",expiry:'2026-08-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g3',category:'Göz Kremleri',name:'Elensilia CPP BABY COLLAGEN KREM',ml:'30 ml',expiry:'2027-05-20',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g4',category:'Göz Kremleri',name:'GOODAL Vita-C Eye Cream',ml:'15 ml',expiry:'2027-08-11',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g5',category:'Göz Kremleri',name:'GOODAL Vita-C Eye Cream',ml:'30 ml',expiry:'2027-08-18',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g6',category:'Göz Kremleri',name:'Newlab Argireline caffeine eye cream',ml:'15 ml',expiry:'2028-01-01',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'g7',category:'Göz Kremleri',name:'Dr. Melaxin EYEPHALT',ml:'10 ml',expiry:'2027-06-30',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'g8',category:'Göz Kremleri',name:'Dr. Melaxin TX RETİNALSOME DOUBLE EFFECT EYE CREAM',ml:'40 gr',expiry:'2028-01-20',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s1',category:'Güneş Kremleri',name:'SKIN AQUA Tone up SPF (MOR)',ml:'80 gr',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s2',category:'Güneş Kremleri',name:'GARNIER Koyu Leke Reouth SPF',ml:'40 ml',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s3',category:'Güneş Kremleri',name:'LA ROCHE Anthelros Sprey',ml:'200 ml',expiry:'2026-03-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s4',category:'Güneş Kremleri',name:'BEAUTY of JOSEON Matte STICK SPF',ml:'18 gr',expiry:'2026-03-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s5',category:'Güneş Kremleri',name:"d'ALBA UV Essence Waterfull",ml:'50 ml (Eyl 26)',expiry:'2026-09-03',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'s6',category:'Güneş Kremleri',name:'La ROCHE Anthelros SPF mist',ml:'75 ml',expiry:'2026-11-01',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'s7',category:'Güneş Kremleri',name:"d'ALBA UV Essence Waterfull",ml:'50 ml (Ara 26)',expiry:'2026-12-31',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s8',category:'Güneş Kremleri',name:'BEAUTY of JOSEON Rice Relief SPF',ml:'50 ml',expiry:'2027-03-25',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s9',category:'Güneş Kremleri',name:'MISSHA PureBlock Toneup SPF',ml:'50 ml',expiry:'2027-04-29',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'s10',category:'Güneş Kremleri',name:'MIA Klinika tiger grass cica cc cream',ml:'30 ml',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s11',category:'Güneş Kremleri',name:'Frankly SPF',ml:'50 ml',expiry:'2027-06-25',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'s12',category:'Güneş Kremleri',name:'Skinsensual SPF 50 BB Cream',ml:'50 ml',expiry:'2028-07-02',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'m1',category:'Makyaj Temizleyici',name:'GaRNIER Express Mor Göz Makyaj Temizleyici',ml:'125 ml',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'m2',category:'Makyaj Temizleyici',name:'Garnier Besleyici miseller çift fazlı temizleme',ml:'400 ml',expiry:'',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'n1',category:'Nemlendiriciler',name:'CHAMOS Cica Centalla Repair',ml:'10 gr',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n2',category:'Nemlendiriciler',name:'Medicube Pdrn Pink Cream',ml:'50 ml',expiry:'2027-03-28',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n3',category:'Nemlendiriciler',name:'Celimax retinal shot',ml:'15 ml',expiry:'2027-08-01',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'n4',category:'Nemlendiriciler',name:'Rejuran turn over active PDRN cream',ml:'50 ml',expiry:'2027-08-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n5',category:'Nemlendiriciler',name:'KAINE Vegan Collogen cream',ml:'50 ml',expiry:'2027-09-03',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n6',category:'Nemlendiriciler',name:'Round Lab Birch Juice Cream',ml:'80+20 ml',expiry:'2028-02-25',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'n7',category:'Nemlendiriciler',name:'Dr. Rejuall PDRN repair cream',ml:'20 gr',expiry:'2028-04-21',adet:4,bitti:false,rating:0,yorum:''},
+  {id:'n8',category:'Nemlendiriciler',name:'Illiyoon ceramide ATO soothing gel',ml:'175 ml',expiry:'2028-06-03',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n9',category:'Nemlendiriciler',name:'S.Nature Aqua Squalane Cream',ml:'60 ml',expiry:'2028-06-24',adet:2,bitti:false,rating:0,yorum:''},
+  {id:'n10',category:'Nemlendiriciler',name:'Dr. Althea 345 relief cream',ml:'50 ml',expiry:'2028-06-29',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n11',category:'Nemlendiriciler',name:'Medipeel Melanox Ampule',ml:'30 ml',expiry:'2028-07-13',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n12',category:'Nemlendiriciler',name:'Dr. Melaxin TX CREAM LEKE KREMİ',ml:'50 gr',expiry:'2028-06-10',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n13',category:'Nemlendiriciler',name:'Pure Choice Barrier Kremi',ml:'75 ml',expiry:'2028-01-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n14',category:'Nemlendiriciler',name:'Skinbarrier Ceramide Cream',ml:'50 ml',expiry:'2028-10-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'n15',category:'Nemlendiriciler',name:'Melatonin liposome',ml:'25 gr',expiry:'2028-04-14',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr1',category:'Serumlar',name:'Medicube PDRN pink peptit serum',ml:'30 ml',expiry:'2027-02-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr2',category:'Serumlar',name:'MIA Klinika Azelaik acid serum',ml:'30 ml',expiry:'2028-02-02',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr3',category:'Serumlar',name:'FRANKLY PDRN BOUNCE BALL SERUM',ml:'30 ml',expiry:'2028-05-08',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr4',category:'Serumlar',name:'FRANKLY Closer Pore reducing serum',ml:'30 ml',expiry:'2028-06-04',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr5',category:'Serumlar',name:'Dermafactory volufiline serum',ml:'30 ml',expiry:'2028-04-23',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr6',category:'Serumlar',name:'Saint de lumiere lumilift serum',ml:'30 ml',expiry:'2028-03-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr7',category:'Serumlar',name:'Newlab arbutin niacinamide',ml:'30 ml',expiry:'2027-01-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sr8',category:'Serumlar',name:'Beauty of Joseon glow serum',ml:'30 ml',expiry:'2027-09-18',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sb1',category:'Su Bazlı Temizleyici',name:'Dermalogica daily exfoliant toz',ml:'13 gr',expiry:'',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sb2',category:'Su Bazlı Temizleyici',name:'COSMED Sülfür Salycylic Maske',ml:'75 ml',expiry:'2027-02-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'sb3',category:'Su Bazlı Temizleyici',name:'Maruderm Purifying enzim peeling',ml:'1 ml × 60',expiry:'2027-11-11',adet:60,bitti:false,rating:0,yorum:''},
+  {id:'sb4',category:'Su Bazlı Temizleyici',name:'TTO termal yüz temizleme jeli',ml:'500 ml',expiry:'2028-06-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'y1',category:'Yağ Bazlı Temizleyici',name:'COSMED Atopia Cleansing oil',ml:'1000 ml',expiry:'2027-01-01',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'y2',category:'Yağ Bazlı Temizleyici',name:'Jumiso cleansing oil',ml:'200 ml',expiry:'2028-05-19',adet:1,bitti:false,rating:0,yorum:''},
+  {id:'y3',category:'Yağ Bazlı Temizleyici',name:'COSMED Atopia Cleansing oil',ml:'340 ml',expiry:'2029-02-02',adet:3,bitti:false,rating:0,yorum:''},
+  {id:'y4',category:'Yağ Bazlı Temizleyici',name:'COSMED Atopia Cleansing oil refill',ml:'400 ml',expiry:'2029-03-31',adet:1,bitti:false,rating:0,yorum:''},
+];
+
+// ── HELPERS ──────────────────────────────────────────────────────
+function daysLeft(e){if(!e)return null;const t=new Date();t.setHours(0,0,0,0);return Math.floor((new Date(e)-t)/86400000);}
+function getStatus(d){if(d===null)return 'unknown';if(d<0)return 'expired';if(d<=90)return 'critical';if(d<=180)return 'warning';return 'good';}
+function sortKey(p){const d=daysLeft(p.expiry);return d===null?99999:d;}
+function fmt(d){if(!d)return '';const[y,m,dd]=d.split('-');return `${dd}.${m}.${y}`;}
+function today(){return new Date().toISOString().slice(0,10);}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+function stars(r,sz){let h='';for(let i=1;i<=5;i++)h+=`<span style="color:${i<=r?'#f59e0b':'#d1d5db'};font-size:${sz||16}px;line-height:1;">${i<=r?'★':'☆'}</span>`;return h;}
+
+// ── STORAGE ──────────────────────────────────────────────────────
+const KEY='kozmetik-stok-v3';
+function load(){try{const s=localStorage.getItem(KEY);if(s)return JSON.parse(s);const o=localStorage.getItem('kozmetik-stok-v2')||localStorage.getItem('kozmetik-stok-v1');if(o)return JSON.parse(o).map(p=>({rating:0,yorum:'',...p}));return INITIAL;}catch{return INITIAL;}}
+function save(arr){try{localStorage.setItem(KEY,JSON.stringify(arr));}catch{}}
+
+// ── STATE ─────────────────────────────────────────────────────────
+let S={
+  products:load(), tab:'Tümü', search:'',
+  modal:null, rateModal:null, confirm:null,
+  form:{name:'',category:'Tonikler',ml:'',expiry:'',adet:1},
+  rateForm:{rating:0,yorum:''},
+  toast:'',toastTimer:null,
+};
+function set(p){S={...S,...p};render();}
+function mutate(fn){const p=fn(S.products);save(p);set({products:p});}
+function ping(msg){clearTimeout(S.toastTimer);const t=setTimeout(()=>set({toast:'',toastTimer:null}),2400);set({toast:msg,toastTimer:t});}
+
+// ── EXCEL EXPORT ──────────────────────────────────────────────────
+function exportExcel(){
+  const active = S.products.filter(p=>!p.bitti).sort((a,b)=>sortKey(a)-sortKey(b));
+  const biten  = S.products.filter(p=>p.bitti).sort((a,b)=>(b.bitisTarihi||'').localeCompare(a.bitisTarihi||''));
+
+  const statusLabel = d => {
+    if(d===null) return 'Tarih yok';
+    if(d<0) return 'Süresi doldu';
+    if(d<=90) return 'Kritik';
+    if(d<=180) return 'Yaklaşıyor';
+    return 'İyi';
+  };
+
+  // Aktif stok sayfası
+  const activeRows = [
+    ['Kategori','Ürün Adı','Boyut','Son Kullanma Tarihi','Kalan Gün','Durum','Adet']
+  ];
+  active.forEach(p=>{
+    const d=daysLeft(p.expiry);
+    activeRows.push([
+      p.category, p.name, p.ml,
+      p.expiry ? fmt(p.expiry) : '',
+      d===null ? '' : d,
+      statusLabel(d),
+      p.adet
+    ]);
+  });
+
+  // Biten ürünler sayfası
+  const bitenRows = [
+    ['Kategori','Ürün Adı','Boyut','Bitiş Tarihi','Kullanılan Adet','Puan','Yorum']
+  ];
+  biten.forEach(p=>{
+    bitenRows.push([
+      p.category, p.name, p.ml,
+      p.bitisTarihi ? fmt(p.bitisTarihi) : '',
+      p.adet,
+      p.rating||0,
+      p.yorum||''
+    ]);
+  });
+
+  const wb = XLSX.utils.book_new();
+
+  // Aktif stok sheet
+  const ws1 = XLSX.utils.aoa_to_sheet(activeRows);
+  ws1['!cols'] = [{wch:22},{wch:45},{wch:14},{wch:18},{wch:10},{wch:14},{wch:6}];
+  XLSX.utils.book_append_sheet(wb, ws1, 'Aktif Stok');
+
+  // Biten ürünler sheet
+  const ws2 = XLSX.utils.aoa_to_sheet(bitenRows);
+  ws2['!cols'] = [{wch:22},{wch:45},{wch:14},{wch:14},{wch:14},{wch:6},{wch:40}];
+  XLSX.utils.book_append_sheet(wb, ws2, 'Biten Ürünler');
+
+  const tarih = new Date().toISOString().slice(0,10);
+  XLSX.writeFile(wb, `kozmetik-stok-${tarih}.xlsx`);
+  ping('📊 Excel indirildi');
+}
+
+// ── BITEN LOGIC ──────────────────────────────────────────────────
+function addToBiten(source,count){
+  const existing=S.products.find(p=>p.bitti&&p.name===source.name&&p.category===source.category);
+  if(existing){mutate(arr=>arr.map(p=>p.id===existing.id?{...p,adet:p.adet+count,bitisTarihi:today()}:p));}
+  else{const entry={...source,id:uid(),bitti:true,adet:count,bitisTarihi:today(),rating:source.rating||0,yorum:source.yorum||''};mutate(arr=>[...arr,entry]);}
+}
+function decrement(id){
+  const p=S.products.find(x=>x.id===id);
+  if(!p||p.adet<=0)return;
+  addToBiten(p,1);
+  if(p.adet===1){mutate(arr=>arr.filter(x=>x.id!==id));ping('📦 Son adet biten ürünlere eklendi');}
+  else{mutate(arr=>arr.map(x=>x.id===id?{...x,adet:x.adet-1}:x));ping('📦 1 adet biten ürünlere eklendi');}
+}
+function moveAllToBiten(id){
+  const p=S.products.find(x=>x.id===id);if(!p)return;
+  addToBiten(p,p.adet);mutate(arr=>arr.filter(x=>x.id!==id));set({confirm:null});ping('📦 Biten ürünlere taşındı');
+}
+function restore(id){mutate(arr=>arr.map(x=>x.id===id?{...x,bitti:false,bitisTarihi:''}:x));ping('↩️ Stoka geri alındı');}
+function permaDel(id){mutate(arr=>arr.filter(x=>x.id!==id));set({confirm:null});ping('🗑️ Kalıcı olarak silindi');}
+function saveProduct(){
+  if(!S.form.name.trim())return;
+  const item={...S.form,adet:Math.max(1,Number(S.form.adet)||1),bitti:false,rating:0,yorum:''};
+  if(S.modal==='add'){mutate(arr=>[...arr,{...item,id:uid()}]);ping('✅ Ürün eklendi');}
+  else{mutate(arr=>arr.map(x=>x.id===S.modal.id?{...item,id:x.id,rating:x.rating,yorum:x.yorum}:x));ping('✅ Kaydedildi');}
+  set({modal:null});
+}
+function openRate(id){const p=S.products.find(x=>x.id===id);set({rateModal:id,rateForm:{rating:p.rating||0,yorum:p.yorum||''}});}
+function saveRating(){const id=S.rateModal;const{rating,yorum}=S.rateForm;mutate(arr=>arr.map(x=>x.id===id?{...x,rating,yorum}:x));set({rateModal:null});ping('⭐ Değerlendirme kaydedildi');}
+
+// ── RENDER ────────────────────────────────────────────────────────
+function render(){
+  const{products,tab,search,modal,rateModal,confirm,form,rateForm,toast}=S;
+  const sortedActive=[...products.filter(p=>!p.bitti)].sort((a,b)=>sortKey(a)-sortKey(b));
+  const sortedBiten=[...products.filter(p=>p.bitti)].sort((a,b)=>(b.bitisTarihi||'').localeCompare(a.bitisTarihi||''));
+
+  const list=tab==='Biten Ürünler'
+    ?sortedBiten.filter(p=>!search||p.name.toLowerCase().includes(search.toLowerCase()))
+    :sortedActive.filter(p=>(tab==='Tümü'||p.category===tab)&&(!search||p.name.toLowerCase().includes(search.toLowerCase())));
+
+  const totalA=sortedActive.length,totalAdet=sortedActive.reduce((s,p)=>s+p.adet,0);
+  const expC=sortedActive.filter(p=>{const d=daysLeft(p.expiry);return d!==null&&d<0;}).length;
+  const bitenC=sortedBiten.length;
+
+  let cardsHtml='';
+  if(list.length===0){
+    cardsHtml=`<div class="empty"><div class="empty-ico">${tab==='Biten Ürünler'?'📭':'🔍'}</div><div class="empty-txt">${tab==='Biten Ürünler'?'Henüz biten ürün yok':'Ürün bulunamadı'}</div></div>`;
+  } else if(tab==='Biten Ürünler'){
+    cardsHtml=list.map(p=>{
+      const r=p.rating||0;
+      return `
+        <div class="biten-card">
+          <div class="card-top">
+            <div style="flex:1;min-width:0">
+              <div class="card-name">${esc(p.name)}</div>
+              <div class="card-sub">${esc(p.ml)} · ${EMOJI[p.category]||''} ${esc(p.category)} · <b>${p.adet} adet</b> kullanıldı</div>
+            </div>
+          </div>
+          <div class="biten-bottom">
+            <div>
+              <div class="stars-line">${stars(r,17)}<span style="font-size:11px;color:#9ca3af;margin-left:5px;">${r>0?esc(RATING_LABELS[r]):'Değerlendirilmedi'}</span></div>
+              <div class="bitis-info">🗓️ Son hareket: ${p.bitisTarihi?fmt(p.bitisTarihi):'—'}</div>
+            </div>
+            ${p.yorum?`<div class="yorum-chip">"${esc(p.yorum)}"</div>`:''}
+            <div class="biten-actions">
+              <button class="btn-rate"    data-rate="${p.id}">⭐ Değerlendir</button>
+              <button class="btn-restore" data-restore="${p.id}">↩️ Geri Al</button>
+              <button class="btn-pdel"    data-pdel="${p.id}">🗑️ Sil</button>
+            </div>
+          </div>
+        </div>`;
+    }).join('');
+  } else {
+    cardsHtml=list.map(p=>{
+      const d=daysLeft(p.expiry);const s=ST[getStatus(d)];
+      const dl=!p.expiry?'Tarih girilmemiş':d<0?`${Math.abs(d)} gün önce doldu`:d===0?'Bugün son gün!':`${d} gün kaldı`;
+      return `
+        <div class="card" style="border-left-color:${s.c}">
+          <div class="card-top">
+            <div style="flex:1;min-width:0">
+              <div class="card-name">${esc(p.name)}</div>
+              <div class="card-sub">${esc(p.ml)} · ${EMOJI[p.category]||''} ${esc(p.category)}</div>
+            </div>
+            <div class="card-btns">
+              <button class="btn-icon btn-edit" data-edit="${p.id}">✏️</button>
+              <button class="btn-icon btn-del"  data-delactive="${p.id}">🗑️</button>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <div class="badge" style="background:${s.bg}">
+              <div class="dot" style="background:${s.c}"></div>
+              <span class="badge-text" style="color:${s.c}">${esc(dl)}</span>
+              ${p.expiry?`<span class="badge-date">${fmt(p.expiry)}</span>`:''}
+            </div>
+            <div class="qty">
+              <button class="qty-btn" data-minus="${p.id}">−</button>
+              <span class="qty-val">${p.adet}</span>
+              <button class="qty-btn plus" data-plus="${p.id}">+</button>
+            </div>
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  document.getElementById('app').innerHTML=`
+    <div class="header">
+      <h1>💄 Kozmetik Stok</h1>
+      <p>Son kullanma takibi · adet yönetimi</p>
+      <div class="stats">
+        <div class="stat"><div class="stat-val">${totalA}</div><div class="stat-lbl">Aktif Ürün</div></div>
+        <div class="stat"><div class="stat-val">${totalAdet}</div><div class="stat-lbl">Toplam Adet</div></div>
+        <div class="stat${expC>0?' alert':''}"><div class="stat-val">${expC}</div><div class="stat-lbl">Süresi Dolmuş</div></div>
+        <div class="stat${bitenC>0?' alert':''}"><div class="stat-val">${bitenC}</div><div class="stat-lbl">Biten</div></div>
+      </div>
+    </div>
+
+    <div style="padding:10px 12px 0">
+      <button id="btn-excel" style="width:100%;display:flex;align-items:center;justify-content:center;gap:7px;padding:11px;border-radius:13px;border:none;cursor:pointer;font-size:13px;font-weight:700;font-family:inherit;background:white;color:#16a34a;box-shadow:0 2px 10px rgba(22,163,74,.18);">
+        📊 Excel'e Aktar (.xlsx)
+      </button>
+    </div>
+
+    <div class="search-wrap">
+      <input id="search-input" type="text" placeholder="🔍 Ürün ara…" value="${esc(search)}" autocomplete="off">
+    </div>
+
+    <div class="tabs">
+      <button class="tab${tab==='Tümü'?' active':''}" data-tab="Tümü">✨ Tümü</button>
+      ${CATEGORIES.map(c=>`<button class="tab${tab===c?' active':''}" data-tab="${esc(c)}">${EMOJI[c]} ${esc(c)}</button>`).join('')}
+      <button class="tab biten-tab${tab==='Biten Ürünler'?' active':''}" data-tab="Biten Ürünler">
+        📦 Biten${bitenC>0?`<span class="tab-badge">${bitenC}</span>`:''}
+      </button>
+    </div>
+
+    <div class="count">${list.length} ürün</div>
+    <div class="list">${cardsHtml}</div>
+    ${tab!=='Biten Ürünler'?'<button class="fab" id="fab">+</button>':''}
+
+    ${modal!==null?`
+      <div class="overlay" id="overlay">
+        <div class="sheet">
+          <div class="sheet-handle"></div>
+          <h2>${modal==='add'?'➕ Yeni Ürün Ekle':'✏️ Ürünü Düzenle'}</h2>
+          <div class="field"><label>Ürün Adı *</label><input id="f-name" type="text" value="${esc(form.name)}" placeholder="ör: BIBIMCOS Rice Toner"></div>
+          <div class="field"><label>Boyut (ml / gr)</label><input id="f-ml" type="text" value="${esc(form.ml)}" placeholder="ör: 150 ml"></div>
+          <div class="field"><label>Son Kullanma Tarihi</label><input id="f-expiry" type="date" value="${esc(form.expiry)}"></div>
+          <div class="field"><label>Adet</label><input id="f-adet" type="number" min="1" value="${form.adet}"></div>
+          <div class="field"><label>Kategori</label>
+            <select id="f-cat">${CATEGORIES.map(c=>`<option value="${esc(c)}"${form.category===c?' selected':''}>${EMOJI[c]} ${esc(c)}</option>`).join('')}</select>
+          </div>
+          <div class="modal-btns">
+            <button class="btn-cancel" id="modal-cancel">İptal</button>
+            <button class="btn-save" id="modal-save">${modal==='add'?'Ekle':'Kaydet'}</button>
+          </div>
+        </div>
+      </div>`:''}
+
+    ${rateModal!==null?`
+      <div class="rate-overlay" id="rate-overlay">
+        <div class="rate-sheet">
+          <div class="sheet-handle"></div>
+          <h2>⭐ Ürünü Değerlendir</h2>
+          <div class="rate-product">${esc((S.products.find(p=>p.id===rateModal)||{}).name||'')}</div>
+          <div style="text-align:center;font-size:12px;color:#9ca3af;margin-bottom:6px;">Kaç puan veriyorsun?</div>
+          <div class="stars-big">
+            ${[1,2,3,4,5].map(i=>`<span class="star-big" data-sv="${i}" style="color:${i<=rateForm.rating?'#f59e0b':'#d1d5db'}">${i<=rateForm.rating?'★':'☆'}</span>`).join('')}
+          </div>
+          <div id="rate-label" style="text-align:center;font-size:14px;font-weight:700;color:${rateForm.rating?'#f59e0b':'#9ca3af'};margin-bottom:16px;">${rateForm.rating?esc(RATING_LABELS[rateForm.rating]):'Seç…'}</div>
+          <div class="field"><label>Yorum (isteğe bağlı)</label><textarea id="rate-yorum" placeholder="Bu ürün hakkında ne düşünüyorsun?">${esc(rateForm.yorum)}</textarea></div>
+          <div class="modal-btns">
+            <button class="btn-cancel" id="rate-cancel">İptal</button>
+            <button class="btn-save" id="rate-save">Kaydet</button>
+          </div>
+        </div>
+      </div>`:''}
+
+    ${confirm!==null?`
+      <div class="confirm-overlay">
+        <div class="confirm-box">
+          <div class="confirm-ico">${confirm.type==='pdel'?'🗑️':'📦'}</div>
+          <h3>${confirm.type==='pdel'?'Kalıcı olarak silinsin mi?':'Biten ürünlere taşınsın mı?'}</h3>
+          <p>${confirm.type==='pdel'?'Bu işlem geri alınamaz.':'Tüm adet biten ürünlere eklenecek.'}</p>
+          <div class="modal-btns">
+            <button class="btn-cancel" id="confirm-cancel">İptal</button>
+            <button class="${confirm.type==='pdel'?'btn-del-confirm':'btn-save'}" id="confirm-ok">${confirm.type==='pdel'?'Kalıcı Sil':'Taşı'}</button>
+          </div>
+        </div>
+      </div>`:''}
+
+    ${toast?`<div class="toast">${esc(toast)}</div>`:''}
+  `;
+  attach();
+}
+
+// ── EVENTS ────────────────────────────────────────────────────────
+function attach(){
+  const si=document.getElementById('search-input');
+  if(si){si.addEventListener('input',e=>set({search:e.target.value}));si.setSelectionRange&&si.setSelectionRange(si.value.length,si.value.length);}
+
+  document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>set({tab:b.dataset.tab})));
+
+  const fab=document.getElementById('fab');
+  if(fab)fab.addEventListener('click',()=>set({modal:'add',form:{name:'',category:'Tonikler',ml:'',expiry:'',adet:1}}));
+
+  const btnExcel=document.getElementById('btn-excel');
+  if(btnExcel)btnExcel.addEventListener('click',exportExcel);
+
+  document.querySelectorAll('[data-edit]').forEach(b=>b.addEventListener('click',()=>{
+    const p=S.products.find(x=>x.id===b.dataset.edit);
+    if(p)set({modal:p,form:{name:p.name,category:p.category,ml:p.ml,expiry:p.expiry||'',adet:p.adet}});
+  }));
+  document.querySelectorAll('[data-delactive]').forEach(b=>b.addEventListener('click',()=>set({confirm:{id:b.dataset.delactive,type:'move'}})));
+  document.querySelectorAll('[data-minus]').forEach(b=>b.addEventListener('click',()=>decrement(b.dataset.minus)));
+  document.querySelectorAll('[data-plus]').forEach(b=>b.addEventListener('click',()=>mutate(arr=>arr.map(x=>x.id===b.dataset.plus?{...x,adet:x.adet+1}:x))));
+
+  document.querySelectorAll('[data-rate]').forEach(b=>b.addEventListener('click',()=>openRate(b.dataset.rate)));
+  document.querySelectorAll('[data-restore]').forEach(b=>b.addEventListener('click',()=>restore(b.dataset.restore)));
+  document.querySelectorAll('[data-pdel]').forEach(b=>b.addEventListener('click',()=>set({confirm:{id:b.dataset.pdel,type:'pdel'}})));
+
+  const ov=document.getElementById('overlay');
+  if(ov){
+    ov.addEventListener('click',e=>{if(e.target===ov)set({modal:null});});
+    document.getElementById('modal-cancel').addEventListener('click',()=>set({modal:null}));
+    document.getElementById('modal-save').addEventListener('click',()=>{
+      S.form.name=document.getElementById('f-name').value;
+      S.form.ml=document.getElementById('f-ml').value;
+      S.form.expiry=document.getElementById('f-expiry').value;
+      S.form.adet=document.getElementById('f-adet').value;
+      S.form.category=document.getElementById('f-cat').value;
+      saveProduct();
+    });
+  }
+
+  const rv=document.getElementById('rate-overlay');
+  if(rv){
+    rv.addEventListener('click',e=>{if(e.target===rv)set({rateModal:null});});
+    document.getElementById('rate-cancel').addEventListener('click',()=>set({rateModal:null}));
+    document.getElementById('rate-save').addEventListener('click',()=>{S.rateForm.yorum=document.getElementById('rate-yorum').value;saveRating();});
+    document.querySelectorAll('[data-sv]').forEach(star=>{
+      star.addEventListener('click',()=>{
+        const v=parseInt(star.dataset.sv);S.rateForm.rating=v;
+        document.querySelectorAll('[data-sv]').forEach(s=>{const sv=parseInt(s.dataset.sv);s.style.color=sv<=v?'#f59e0b':'#d1d5db';s.textContent=sv<=v?'★':'☆';});
+        const lbl=document.getElementById('rate-label');if(lbl){lbl.textContent=RATING_LABELS[v];lbl.style.color='#f59e0b';}
+      });
+    });
+  }
+
+  const cc=document.getElementById('confirm-cancel');if(cc)cc.addEventListener('click',()=>set({confirm:null}));
+  const co=document.getElementById('confirm-ok');
+  if(co)co.addEventListener('click',()=>{
+    if(S.confirm.type==='pdel')permaDel(S.confirm.id);
+    else moveAllToBiten(S.confirm.id);
+  });
+}
+
+render();
+</script>
+</body>
+</html>
